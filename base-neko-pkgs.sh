@@ -68,12 +68,17 @@ XFCE="
     numlockx
 "
 LXQT="
-    kate
-    mpv
-    lxqt
-    xfwm4
-    nwg-look
-    xfwm4-themes
+    featherpad
+    vlc
+    lxqt-wayland
+   	wdisplays
+    wlr-randr
+	xwayland-satellite
+	swaylock
+	wlopm
+	kanshi
+	pavucontrol-qt
+	kvantum
     lightdm
     lightdm-webkit2-greeter
     lightdm-gtk-greeter-settings
@@ -82,6 +87,8 @@ LXQT="
     gvfs-smb
     udisks2
     firefox
+    qt6-wayland-client
+	qt6-wayland
     qt6-virtualkeyboard
     qt6-svg
     qt6-multimedia
@@ -277,7 +284,6 @@ LABWC="
 	gtkmm
 	pcmanfm
     wlr-randr
-    wdisplays
 "
 
 NIRI="
